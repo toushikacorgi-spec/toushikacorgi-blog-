@@ -1,0 +1,16 @@
+baseURL = "https://toushikacorgi.com/"
+languageCode = "ja"
+title = "toushikacorgi"
+theme = "PaperMod"
+
+[params]
+  defaultTheme = "auto"
+  ShowReadingTime = true
+  ShowPostNavLinks = true
+  ShowBreadCrumbs = true
+
+[menu]
+  [[menu.main]]
+    name = "記事一覧"
+    url = "/posts/"
+    weight = 1
