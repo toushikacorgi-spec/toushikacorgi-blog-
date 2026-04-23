@@ -1,0 +1,128 @@
+@import url('https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;500;700&display=swap');
+
+:root {
+  --gap: 24px;
+  --content-gap: 20px;
+  --main-width: 720px;
+  --radius: 16px;
+
+  /* ミントグリーンカラー */
+  --theme: #f0faf5;
+  --entry: #ffffff;
+  --primary: #2d6a4f;
+  --secondary: #52b788;
+  --border: #b7e4c7;
+  --tertiary: #d8f3dc;
+  --content: #1b4332;
+  --hljs-bg: #d8f3dc;
+  --code-bg: #d8f3dc;
+  --code: #1b4332;
+}
+
+/* フォント全体 */
+body {
+  font-family: 'M PLUS Rounded 1c', 'Hiragino Maru Gothic ProN', 'Rounded Mplus 1c', sans-serif;
+  background-color: var(--theme);
+}
+
+/* ヘッダー */
+.header {
+  background: linear-gradient(135deg, #95d5b2, #52b788);
+  box-shadow: 0 2px 12px rgba(82, 183, 136, 0.2);
+}
+
+.header .logo a,
+.header nav a {
+  color: #fff !important;
+  font-weight: 700;
+}
+
+/* 記事カード */
+.post-entry {
+  border-radius: var(--radius);
+  border: 1.5px solid var(--border);
+  background: #fff;
+  box-shadow: 0 2px 10px rgba(82, 183, 136, 0.1);
+  transition: transform 0.2s, box-shadow 0.2s;
+  padding: 20px;
+  margin-bottom: 16px;
+}
+
+.post-entry:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(82, 183, 136, 0.2);
+}
+
+/* タイトル */
+.post-title {
+  font-weight: 700;
+  color: var(--primary);
+}
+
+h1, h2, h3, h4 {
+  font-family: 'M PLUS Rounded 1c', sans-serif;
+  font-weight: 700;
+  color: var(--primary);
+}
+
+/* 記事本文 */
+.post-content {
+  line-height: 1.9;
+  color: #2d4a3e;
+}
+
+/* リンク */
+a {
+  color: #52b788;
+}
+
+a:hover {
+  color: #2d6a4f;
+}
+
+/* タグ・カテゴリ */
+.post-tags a,
+.terms-tags a {
+  background: #d8f3dc;
+  color: #2d6a4f;
+  border-radius: 20px;
+  padding: 3px 12px;
+  font-size: 0.85em;
+  border: none;
+}
+
+.post-tags a:hover,
+.terms-tags a:hover {
+  background: #95d5b2;
+  color: #fff;
+}
+
+/* フッター */
+.footer {
+  background: linear-gradient(135deg, #95d5b2, #52b788);
+  color: #fff;
+}
+
+.footer a {
+  color: #fff;
+}
+
+/* ページネーション */
+.pagination .page-item .page-link {
+  border-radius: 20px;
+  border-color: var(--border);
+  color: var(--primary);
+}
+
+/* コードブロック */
+.post-content code {
+  background: var(--code-bg);
+  border-radius: 6px;
+  padding: 2px 6px;
+  color: var(--primary);
+}
+
+/* 区切り線 */
+hr {
+  border-color: var(--border);
+}
