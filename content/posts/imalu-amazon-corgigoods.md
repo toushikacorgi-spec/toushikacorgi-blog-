@@ -6,8 +6,9 @@ categories:
   - "コーギー"
 tags:
   - "グッズ"
+author: "投資家コーギー ほたて"
+description: "コーギー大好きなんだけど、お店とかで探してもコーギーグッズって見つけられないんだよなぁ…"
 ---
-
 コーギー大好きなんだけど、お店とかで探してもコーギーグッズって見つけられないんだよなぁ…
 
 家をコーギーグッズで埋め尽くしたいけど、商品が探せないよ…！
@@ -40,8 +41,6 @@ tags:
 
 ## ブロックで作れる置物コーギー【パズル×コーギ】　★★★★★（税込６４８０円）
 
-![](https://toushikacorgi.com/wp-content/uploads/2025/05/投資×コーギー-150-1024x576.png)
-
 [
    Amazonで購入
 ](https://www.amazon.co.jp/%E3%83%AA%E3%82%A2%E3%83%AB%E3%81%AA%E5%8B%95%E7%89%A9%E3%82%AA%E3%83%96%E3%82%B8%E3%82%A7%E3%82%92%E4%BD%9C%E3%82%8C%E3%82%8B-%E3%83%96%E3%83%AD%E3%83%83%E3%82%AF%E3%81%8A%E3%82%82%E3%81%A1%E3%82%83-30-6%C3%979-4%C3%97%E9%AB%98%E3%81%9520cm-%E3%83%8D%E3%82%B8%E3%81%A7%E5%9B%BA%E5%AE%9A%E3%81%99%E3%82%8B%E4%B8%88%E5%A4%AB%E3%81%AA%E3%83%96%E3%83%AD%E3%83%83%E3%82%AF-%E3%82%A8%E3%83%B3%E3%83%B4%E3%82%A7%E3%83%BC%E3%83%AB%E3%83%98%E3%83%AB%E3%83%83%E3%82%AF/dp/B09V4H3WSW?__mk_ja_JP=%E3%82%AB%E3%82%BF%E3%82%AB%E3%83%8A&crid=SVEQG9WC9UA7&dib=eyJ2IjoiMSJ9.pmHSQWSotuTqtBtlB-dATWw9bVLC0BQeoXKYE1RvF8g0Xtu3EtwsmbHZhHqt61sCv5THmboYm19UxksWo4z_vlv0qs41FiivkMHisyHWvjHp0dhpfvFtGQoscpUOz7_36xgN-Yia_9fukkmrzEhJPWMN36k15jPOx8-wftuwq7KHuXTn3VGYZIyDDgRZPGisltMeLAM8a-zDDSPXmlj0snnUY5UXjMQY1dJ65bcVHRm3tV9xasWYYCLJFiydVUgLo66blIo13_YawnOsmkCvQeVSGLgdQdggg5D0s5LERoc.gxc2rQ7TDcPjB68dllSS7SkKassD-1J6D29ZvrtNAiQ&dib_tag=se&keywords=%E3%82%B3%E3%83%BC%E3%82%AE%E3%83%BC&qid=1748556720&sprefix=%E3%82%B3%E3%83%BC%E3%82%AE%E3%83%BC%2Caps%2C300&sr=8-12-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9tdGY&psc=1&linkCode=ll1&tag=toushikacorgi-22&linkId=2ff64d1e5a9a1a8db747f8f681431e1d&language=ja_JP&ref_=as_li_ss_tl)
@@ -68,8 +67,6 @@ tags:
 
 ## コーギーの巣を発見！1/6 スケールミニチュアコーギーフィギュア　★★★★★（税込２１１１円）
 
-![](https://toushikacorgi.com/wp-content/uploads/2025/06/投資×コーギー-156-1024x576.png)
-
 [
    Amazonで購入
 ](https://www.amazon.co.jp/moin-%E3%83%95%E3%82%A3%E3%82%AE%E3%83%A5%E3%82%A2-%E3%82%AA%E3%83%BC%E3%83%8A%E3%83%A1%E3%83%B3%E3%83%88-%E6%9C%AC%E7%89%A9%E3%81%9D%E3%81%A3%E3%81%8F%E3%82%8A-2403fig36/dp/B0CRDZF7CP?__mk_ja_JP=%E3%82%AB%E3%82%BF%E3%82%AB%E3%83%8A&crid=SVEQG9WC9UA7&dib=eyJ2IjoiMSJ9.pmHSQWSotuTqtBtlB-dATWw9bVLC0BQeoXKYE1RvF8g0Xtu3EtwsmbHZhHqt61sCv5THmboYm19UxksWo4z_vlv0qs41FiivkMHisyHWvjHp0dhpfvFtGQoscpUOz7_36xgN-Yia_9fukkmrzEhJPWMN36k15jPOx8-wftuwq7KHuXTn3VGYZIyDDgRZPGisltMeLAM8a-zDDSPXmlj0snnUY5UXjMQY1dJ65bcVHRm3tV9xasWYYCLJFiydVUgLo66blIo13_YawnOsmkCvQeVSGLgdQdggg5D0s5LERoc.gxc2rQ7TDcPjB68dllSS7SkKassD-1J6D29ZvrtNAiQ&dib_tag=se&keywords=%E3%82%B3%E3%83%BC%E3%82%AE%E3%83%BC&qid=1748556720&sprefix=%E3%82%B3%E3%83%BC%E3%82%AE%E3%83%BC%2Caps%2C300&sr=8-59&th=1&linkCode=ll1&tag=toushikacorgi-22&linkId=453ada9f413e7bbdefbf666cfdfecaaa&language=ja_JP&ref_=as_li_ss_tl)
@@ -89,8 +86,6 @@ tags:
 犬好きの方へ自分用にはもちろん、誕生日、ホワイトデー、記念日など、大切な方へのプレゼント、贈り物にいかがですか？
 
 ## 本物そっくり！パーフェクトペット (小サイズ) コーギー ぬいぐるみ　★★★★☆（税込７４８０円）
-
-![](https://toushikacorgi.com/wp-content/uploads/2025/06/投資×コーギー-155-1024x576.png)
 
 [
    Amazonで購入
@@ -114,8 +109,6 @@ tags:
 
 ## これであなたもムキムキ！？筋トレコーギーTシャツ　★★★★☆（税込１７８０円）
 
-![](https://toushikacorgi.com/wp-content/uploads/2025/05/投資×コーギー-152-1024x576.png)
-
 [
    Amazonで購入
 ](https://www.amazon.co.jp/Fox-Republic-%E3%82%A6%E3%82%A7%E3%83%AB%E3%82%B7%E3%83%A5%E3%83%BB%E3%82%B3%E3%83%BC%E3%82%AE%E3%83%BC-%E3%83%80%E3%83%B3%E3%83%99%E3%83%AB-T%E3%82%B7%E3%83%A3%E3%83%84/dp/B0BL6S8D5N?__mk_ja_JP=%E3%82%AB%E3%82%BF%E3%82%AB%E3%83%8A&crid=SVEQG9WC9UA7&dib=eyJ2IjoiMSJ9.pmHSQWSotuTqtBtlB-dATWw9bVLC0BQeoXKYE1RvF8g0Xtu3EtwsmbHZhHqt61sCv5THmboYm19UxksWo4z_vlv0qs41FiivkMHisyHWvjHp0dhpfvFtGQoscpUOz7_36xgN-Yia_9fukkmrzEhJPWMN36k15jPOx8-wftuwq7KHuXTn3VGYZIyDDgRZPGisltMeLAM8a-zDDSPXmlj0snnUY5UXjMQY1dJ65bcVHRm3tV9xasWYYCLJFiydVUgLo66blIo13_YawnOsmkCvQeVSGLgdQdggg5D0s5LERoc.gxc2rQ7TDcPjB68dllSS7SkKassD-1J6D29ZvrtNAiQ&dib_tag=se&keywords=%E3%82%B3%E3%83%BC%E3%82%AE%E3%83%BC&qid=1748556720&sprefix=%E3%82%B3%E3%83%BC%E3%82%AE%E3%83%BC%2Caps%2C300&sr=8-11-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9tdGY&th=1&psc=1&linkCode=ll1&tag=toushikacorgi-22&linkId=8d4dc758e65ff8f0329a0ec37407db21&language=ja_JP&ref_=as_li_ss_tl)
@@ -138,8 +131,6 @@ tags:
 
 ## 可愛いコーギーがボードゲームに！？クレイジーコーギー　★★★★☆（税込２１５０円）
 
-![](https://toushikacorgi.com/wp-content/uploads/2025/05/投資×コーギー-153-1024x576.png)
-
 [
    Amazonで購入
 ](https://www.amazon.co.jp/%E5%BF%83%E7%81%ABGAMES-%E3%82%AF%E3%83%AC%E3%82%A4%E3%82%B8%E3%83%BC%E3%82%B3%E3%83%BC%E3%82%AE%E3%83%BC-%E3%83%9C%E3%83%BC%E3%83%89%E3%82%B2%E3%83%BC%E3%83%A0/dp/B0DNJVK6Q2?__mk_ja_JP=%E3%82%AB%E3%82%BF%E3%82%AB%E3%83%8A&crid=SVEQG9WC9UA7&dib=eyJ2IjoiMSJ9.pmHSQWSotuTqtBtlB-dATWw9bVLC0BQeoXKYE1RvF8g0Xtu3EtwsmbHZhHqt61sCv5THmboYm19UxksWo4z_vlv0qs41FiivkMHisyHWvjHp0dhpfvFtGQoscpUOz7_36xgN-Yia_9fukkmrzEhJPWMN36k15jPOx8-wftuwq7KHuXTn3VGYZIyDDgRZPGisltMeLAM8a-zDDSPXmlj0snnUY5UXjMQY1dJ65bcVHRm3tV9xasWYYCLJFiydVUgLo66blIo13_YawnOsmkCvQeVSGLgdQdggg5D0s5LERoc.gxc2rQ7TDcPjB68dllSS7SkKassD-1J6D29ZvrtNAiQ&dib_tag=se&keywords=%E3%82%B3%E3%83%BC%E3%82%AE%E3%83%BC&qid=1748556720&sprefix=%E3%82%B3%E3%83%BC%E3%82%AE%E3%83%BC%2Caps%2C300&sr=8-26&linkCode=ll1&tag=toushikacorgi-22&linkId=ce1ed846544fc0af4a9c67fd576f0185&language=ja_JP&ref_=as_li_ss_tl)
@@ -159,8 +150,6 @@ tags:
 表情やポーズが違うコーギーがたくさんいるので、お気に入りの子を見つけておやつをあげて、友達と遊んでみてね♪
 
 ## 最高の癒しをプレゼント♪コーギーもふもふ抱き枕 (40cm)　★★★☆☆（税込１９９９円）
-
-![](https://toushikacorgi.com/wp-content/uploads/2025/06/投資×コーギー-154-1024x576.png)
 
 [
    Amazonで購入
@@ -188,8 +177,6 @@ tags:
 
 ## コーギーリング【コーギー好きの女性に渡せばイチコロ！】　★★☆☆☆（税込２４５５円）
 
-![](https://toushikacorgi.com/wp-content/uploads/2025/05/投資×コーギー-151-1024x576.png)
-
 [
    Amazonで購入
 ](https://www.amazon.co.jp/Rockyu-%E3%83%AC%E3%83%87%E3%82%A3%E3%83%BC%E3%82%B9-%E3%83%95%E3%83%AA%E3%83%BC%E3%82%B5%E3%82%A4%E3%82%BA-%E5%8F%AF%E6%84%9B%E3%81%84%E3%82%B3%E3%83%BC%E3%82%AE%E3%83%BC-%E3%83%9A%E3%83%83%E3%83%88%E3%82%B8%E3%83%A5%E3%82%A8%E3%83%AA%E3%83%BC/dp/B0DCZG3RLQ?__mk_ja_JP=%E3%82%AB%E3%82%BF%E3%82%AB%E3%83%8A&crid=SVEQG9WC9UA7&dib=eyJ2IjoiMSJ9.pmHSQWSotuTqtBtlB-dATWw9bVLC0BQeoXKYE1RvF8g0Xtu3Etw%20smbHZhHqt61sCv5THmboYm19UxksWo4z_vlv0qs41FiivkMHisyHWvjHp0dhpfvFtGQoscpUOz7_36xgN-Yia_9fukkmrzEhJPWMN36k15jPOx8-wftuwq7KHuXTn3VGYZIyDDgRZPGisltMeLAM8a-zDDSPXmlj0snnUY5UXjMQY1dJ65bcVHRm3tV9xasWYYCLJFiydVUgLo66blIo13_YawnOsmkCvQeVSGLgdQdggg5D0s5LERoc.gxc2rQ7TDcPjB68dllSS7SkKassD-1J6D29ZvrtNAiQ&dib_tag=se&keywords=%E3%82%B3%E3%83%BC%E3%82%AE%E3%83%BC&qid=1748556720&sprefix=%E3%82%B3%E3%83%BC%E3%82%AE%E3%83%BC%2Caps%2C300&sr=8-20-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9tdGY&psc=1&linkCode=ll1&tag=toushikacorgi-22&linkId=83b800f4520a95424f705c3c12a03797&language=ja_JP&ref_=as_li_ss_tl)
@@ -215,8 +202,6 @@ tags:
 という人にしか向いてないかも…。
 
 ## コーギーとお出かけ！コーギーキーホルダー10cm　★☆☆☆☆（税込１３５０円）
-
-![](https://toushikacorgi.com/wp-content/uploads/2025/06/投資×コーギー-157-1024x576.png)
 
 [
    Amazonで購入
@@ -246,13 +231,9 @@ tags:
 
 そのため、私目線星１とさせていただきました。
 
-![](https://toushikacorgi.com/wp-content/uploads/2025/06/投資×コーギー-158-1024x576.png)
-
 うちのコーギーの魅力を目に焼き付けてください。
 
 ## まとめ：根気よく探せば目当てのコーギーグッズは手に入れられる！
-
-![](https://toushikacorgi.com/wp-content/uploads/2025/06/投資×コーギー-159-1024x576.png)
 
 いかがでしたでしょうか。
 

@@ -1,16 +1,76 @@
 baseURL = "https://toushikacorgi.com/"
-languageCode = "ja"
-title = "toushikacorgi"
+locale = "ja-JP"
+defaultContentLanguage = "ja"
+title = "投資家コーギーほたて"
 theme = "PaperMod"
+timeZone = "Asia/Tokyo"
+enableGitInfo = true
+enableRobotsTXT = true
+summaryLength = 120
+
+[pagination]
+  pagerSize = 10
+
+[taxonomies]
+  category = "categories"
+  tag = "tags"
+
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
 
 [params]
+  env = "production"
+  title = "投資家コーギーほたて"
+  description = "コーギーと暮らしながら投資を続ける「投資家コーギー ほたて」のブログ。コーギーの飼育・健康・グッズと、初心者向けの投資・お金の話を実体験から書いています。"
+  author = "投資家コーギー ほたて"
   defaultTheme = "auto"
   ShowReadingTime = true
   ShowPostNavLinks = true
   ShowBreadCrumbs = true
+  ShowLastMod = true
+  ShowToc = true
+  TocOpen = false
+  ShowShareButtons = false
+  ShowCodeCopyButtons = false
+  disableSpecial1stPost = true
+  images = ["images/hotate-main.svg"]
+
+  [params.label]
+    text = "投資家コーギーほたて"
+    icon = "images/hotate-basic.svg"
+    iconHeight = 36
+
+  [params.assets]
+    favicon = "favicon.svg"
+    favicon16x16 = "favicon.svg"
+    favicon32x32 = "favicon.svg"
+    apple_touch_icon = "favicon.svg"
+    safari_pinned_tab = "favicon.svg"
+    theme_color = "#52b788"
+    msapplication_TileColor = "#52b788"
+
+  [params.homeInfoParams]
+    Title = "投資家コーギーほたて"
+    Content = "![投資家コーギーほたて](/images/hotate-main.svg)\n\nコーギーと暮らしながら、投資を続けています。\nコーギーの飼育・健康・グッズのことと、初心者向けの投資・お金の話を、実体験から書いていきます。"
 
 [menu]
   [[menu.main]]
     name = "記事一覧"
     url = "/posts/"
     weight = 1
+  [[menu.main]]
+    name = "コーギー"
+    url = "/categories/コーギー/"
+    weight = 2
+  [[menu.main]]
+    name = "お金・投資"
+    url = "/categories/お金/"
+    weight = 3
+  [[menu.main]]
+    name = "検索"
+    url = "/search/"
+    weight = 4
+  [[menu.main]]
+    name = "プロフィール"
+    url = "/about/"
+    weight = 5
