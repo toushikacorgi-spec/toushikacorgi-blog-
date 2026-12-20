@@ -33,10 +33,25 @@ summaryLength = 120
   ShowShareButtons = false
   ShowCodeCopyButtons = false
   disableSpecial1stPost = true
+  images = ["images/hotate-main.svg"]
+
+  [params.label]
+    text = "投資家コーギーほたて"
+    icon = "images/hotate-basic.svg"
+    iconHeight = 36
+
+  [params.assets]
+    favicon = "favicon.svg"
+    favicon16x16 = "favicon.svg"
+    favicon32x32 = "favicon.svg"
+    apple_touch_icon = "favicon.svg"
+    safari_pinned_tab = "favicon.svg"
+    theme_color = "#52b788"
+    msapplication_TileColor = "#52b788"
 
   [params.homeInfoParams]
     Title = "投資家コーギーほたて"
-    Content = "コーギーと暮らしながら、投資を続けています。\nコーギーの飼育・健康・グッズのことと、初心者向けの投資・お金の話を、実体験から書いていきます。"
+    Content = "![投資家コーギーほたて](/images/hotate-main.svg)\n\nコーギーと暮らしながら、投資を続けています。\nコーギーの飼育・健康・グッズのことと、初心者向けの投資・お金の話を、実体験から書いていきます。"
 
 [menu]
   [[menu.main]]

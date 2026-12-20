@@ -126,3 +126,24 @@ a:hover {
 hr {
   border-color: var(--border);
 }
+
+/* メインキャラクター */
+.home-info .entry-content img {
+  max-height: 340px;
+  width: auto;
+  margin: 0 auto 16px;
+  border-radius: var(--radius);
+  display: block;
+}
+.post-content img[src*="hotate-main"] {
+  max-height: 420px;
+  width: auto;
+  margin: 0 auto 20px;
+  border-radius: var(--radius);
+  display: block;
+}
+.logo img {
+  border-radius: 50%;
+  object-fit: cover;
+  width: 36px;
+}
