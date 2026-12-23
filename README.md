@@ -1,7 +1,7 @@
-# toushikacorgi
+# hotatecorgi
 
-「投資家コーギー ほたて」のブログ（https://toushikacorgi.com/）です。
-Hugo + PaperMod テーマで、main ブランチへの push で GitHub Pages へ自動デプロイされます。
+「投資家コーギー ほたて」のブログ（https://hotatecorgi.com/）です。
+Hugo + PaperMod テーマで、Cloudflare Pages へデプロイします（ビルドコマンド: `hugo --minify`、出力ディレクトリ: `public`、環境変数 `HUGO_VERSION` に使用バージョンを指定）。
 
 ## 構成
 
